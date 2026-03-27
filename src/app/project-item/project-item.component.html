@@ -1,0 +1,10 @@
+<div class="project">
+  <h3>{{ project.name }}</h3>
+  <p><strong>Client:</strong> {{ project.client }}</p>
+  <p><strong>Duration:</strong> {{ project.duration }}</p>
+  <p><strong>Technologies:</strong> {{ project.technologies.join(', ') }}</p>
+  <p><strong>Responsibilities:</strong></p>
+  <ul>
+    <li *ngFor="let resp of project.responsibilities">{{ resp }}</li>
+  </ul>
+</div>

@@ -1,0 +1,9 @@
+<div class="blog-detail" *ngIf="blog">
+  <h2>{{ blog.title }}</h2>
+  <p class="date">Published on: {{ blog.date }}</p>
+  <p class="summary">{{ blog.summary }}</p>
+  <div class="content">
+    <p>{{ blog.content }}</p>
+  </div>
+  <a (click)="backToBlogs.emit()" class="back-link">← Back to Blogs</a>
+</div>

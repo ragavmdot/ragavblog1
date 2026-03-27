@@ -1,0 +1,11 @@
+<h2>My Blog Posts</h2>
+<div class="blog-grid" *ngIf="!selectedBlog">
+  <div class="blog-post" *ngFor="let blog of blogs; let i = index">
+    <h3>{{ blog.title }}</h3>
+    <p>Published on: {{ blog.date }}</p>
+    <p>{{ blog.summary }}</p>
+    <a (click)="selectBlog(blog)" class="read-more">Read More</a>
+  </div>
+</div>
+
+<app-bloginfo *ngIf="selectedBlog" [blog]="selectedBlog" (backToBlogs)="backToBlogs()"></app-bloginfo>

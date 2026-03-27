@@ -1,0 +1,24 @@
+.project {
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+.project h3 {
+  margin-top: 0;
+  color: #2e7d32;
+}
+
+.project p {
+  margin: 5px 0;
+}
+
+.project ul {
+  margin: 10px 0;
+  padding-left: 20px;
+}
+
+.project li {
+  margin-bottom: 5px;
+}

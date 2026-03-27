@@ -1,0 +1,5 @@
+<div class="slider">
+  <div class="slides">
+    <img *ngFor="let image of images; let i = index" [src]="image" [class.active]="i === 0" alt="Slide {{i+1}}">
+  </div>
+</div>
